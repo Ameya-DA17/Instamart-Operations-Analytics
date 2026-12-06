@@ -1,0 +1,9 @@
+City,State,Region,CityTier,DarkStores,FirstLaunch
+Ahmedabad,Gujarat,West,Tier 1,2,2025-02-01
+Bengaluru,Karnataka,South,Metro,7,2022-03-01
+Chennai,Tamil Nadu,South,Metro,3,2023-02-01
+Delhi NCR,Delhi,North,Metro,5,2022-05-01
+Hyderabad,Telangana,South,Metro,4,2022-09-01
+Kolkata,West Bengal,East,Metro,2,2023-08-01
+Mumbai,Maharashtra,West,Metro,6,2022-04-01
+Pune,Maharashtra,West,Tier 1,4,2022-10-01

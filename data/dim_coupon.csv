@@ -1,0 +1,12 @@
+CouponCode,Description,CampaignType,DiscountType,DiscountValue,MinOrderValue
+NEW50,Flat ₹50 off on first order,New User,Flat,50,199
+WELCOME100,₹100 off first order above ₹399,New User,Flat,100,399
+SAVE10,10% off up to ₹75,Discount,Percent,10,299
+FRESH20,20% off on fruits & vegetables,Category,Percent,20,199
+FREEDEL,Free delivery,Delivery,Free Delivery,0,99
+PARTY75,₹75 off on orders above ₹599,Discount,Flat,75,599
+FESTIVE150,₹150 off festival orders above ₹999,Festival,Flat,150,999
+HDFC15,15% off with HDFC cards up to ₹100,Bank Offer,Percent,15,399
+UPI25,₹25 cashback on UPI,Payment,Flat,25,249
+COMEBACK60,₹60 off — win-back offer,Retention,Flat,60,249
+NO COUPON,No coupon applied,None,None,0,0

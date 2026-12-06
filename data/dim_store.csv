@@ -1,0 +1,34 @@
+StoreID,StoreName,City,State,Region,CityTier,Locality,Latitude,Longitude,LaunchDate,StoreFormat,AreaSqFt,SKUCapacity
+DS001,Koramangala DS,Bengaluru,Karnataka,South,Metro,Koramangala,12.9352,77.6245,2022-03-01,Mega,4250,6000
+DS002,Indiranagar DS,Bengaluru,Karnataka,South,Metro,Indiranagar,12.9784,77.6408,2022-03-01,Standard,3250,4000
+DS003,HSR Layout DS,Bengaluru,Karnataka,South,Metro,HSR Layout,12.9116,77.6474,2022-06-15,Mega,4550,6000
+DS004,Whitefield DS,Bengaluru,Karnataka,South,Metro,Whitefield,12.9698,77.75,2022-09-01,Standard,3050,4000
+DS005,Jayanagar DS,Bengaluru,Karnataka,South,Metro,Jayanagar,12.925,77.5938,2023-01-10,Standard,3050,4000
+DS006,Hebbal DS,Bengaluru,Karnataka,South,Metro,Hebbal,13.0358,77.597,2023-05-01,Mini,2300,2500
+DS007,Electronic City DS,Bengaluru,Karnataka,South,Metro,Electronic City,12.8452,77.6602,2024-07-01,Mini,1850,2500
+DS008,Andheri West DS,Mumbai,Maharashtra,West,Metro,Andheri West,19.1364,72.8296,2022-04-01,Mega,4600,6000
+DS009,Bandra West DS,Mumbai,Maharashtra,West,Metro,Bandra West,19.0596,72.8295,2022-04-01,Standard,2900,4000
+DS010,Powai DS,Mumbai,Maharashtra,West,Metro,Powai,19.1176,72.906,2022-08-01,Standard,2850,4000
+DS011,Thane West DS,Mumbai,Maharashtra,West,Metro,Thane West,19.2183,72.9781,2023-02-01,Standard,3100,4000
+DS012,Malad West DS,Mumbai,Maharashtra,West,Metro,Malad West,19.1874,72.8484,2023-06-01,Mini,2350,2500
+DS013,Lower Parel DS,Mumbai,Maharashtra,West,Metro,Lower Parel,18.9953,72.83,2024-03-01,Mini,2200,2500
+DS014,Gurugram Sector 29 DS,Delhi NCR,Delhi,North,Metro,Gurugram Sector 29,28.4683,77.0634,2022-05-01,Mega,4650,6000
+DS015,Noida Sector 62 DS,Delhi NCR,Delhi,North,Metro,Noida Sector 62,28.627,77.3726,2022-07-01,Standard,3200,4000
+DS016,Saket DS,Delhi NCR,Delhi,North,Metro,Saket,28.5245,77.2066,2022-10-01,Standard,3250,4000
+DS017,Dwarka DS,Delhi NCR,Delhi,North,Metro,Dwarka,28.5921,77.046,2023-03-01,Standard,3100,4000
+DS018,Rohini DS,Delhi NCR,Delhi,North,Metro,Rohini,28.7495,77.0565,2024-02-01,Mini,1850,2500
+DS019,Gachibowli DS,Hyderabad,Telangana,South,Metro,Gachibowli,17.4401,78.3489,2022-09-01,Mega,4700,6000
+DS020,Madhapur DS,Hyderabad,Telangana,South,Metro,Madhapur,17.4483,78.3915,2022-11-01,Standard,3050,4000
+DS021,Banjara Hills DS,Hyderabad,Telangana,South,Metro,Banjara Hills,17.4156,78.4347,2023-04-01,Standard,3100,4000
+DS022,Kondapur DS,Hyderabad,Telangana,South,Metro,Kondapur,17.4699,78.3578,2024-04-15,Mini,2000,2500
+DS023,Kothrud DS,Pune,Maharashtra,West,Tier 1,Kothrud,18.5074,73.8077,2022-10-01,Standard,2900,4000
+DS024,Baner DS,Pune,Maharashtra,West,Tier 1,Baner,18.559,73.7868,2023-01-01,Standard,3350,4000
+DS025,Viman Nagar DS,Pune,Maharashtra,West,Tier 1,Viman Nagar,18.5679,73.9143,2023-06-01,Mini,2250,2500
+DS026,Hinjewadi DS,Pune,Maharashtra,West,Tier 1,Hinjewadi,18.5913,73.7389,2025-01-15,Mini,2150,2500
+DS027,Anna Nagar DS,Chennai,Tamil Nadu,South,Metro,Anna Nagar,13.085,80.2101,2023-02-01,Standard,3000,4000
+DS028,Velachery DS,Chennai,Tamil Nadu,South,Metro,Velachery,12.9815,80.218,2023-07-01,Standard,3250,4000
+DS029,OMR Thoraipakkam DS,Chennai,Tamil Nadu,South,Metro,OMR Thoraipakkam,12.9416,80.2362,2024-06-01,Mini,2100,2500
+DS030,Salt Lake DS,Kolkata,West Bengal,East,Metro,Salt Lake,22.5867,88.4171,2023-08-01,Standard,3050,4000
+DS031,New Town DS,Kolkata,West Bengal,East,Metro,New Town,22.5958,88.4795,2024-09-01,Mini,2050,2500
+DS032,Satellite DS,Ahmedabad,Gujarat,West,Tier 1,Satellite,23.03,72.5176,2025-02-01,Standard,2900,4000
+DS033,Prahlad Nagar DS,Ahmedabad,Gujarat,West,Tier 1,Prahlad Nagar,23.012,72.5108,2025-05-01,Mini,1850,2500

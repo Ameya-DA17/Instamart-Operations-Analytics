@@ -1,0 +1,192 @@
+ProductID,ProductName,Brand,Category,SubCategory,MRP,CostPrice,IsPrivateLabel,IsPerishable,PriceBand
+P0001,Fresho Banana Robusta 6 pcs,Fresho,Fruits & Vegetables,Fresh Fruits,54.0,37.47,0,1,₹50-149
+P0002,Fresho Apple Shimla 4 pcs,Fresho,Fruits & Vegetables,Fresh Fruits,189.0,122.48,0,1,₹150-299
+P0003,Fresho Pomegranate 3 pcs,Fresho,Fruits & Vegetables,Fresh Fruits,165.0,110.76,0,1,₹150-299
+P0004,Fresho Papaya 1 pc,Fresho,Fruits & Vegetables,Fresh Fruits,69.0,46.55,0,1,₹50-149
+P0005,Fresho Watermelon 1 pc,Fresho,Fruits & Vegetables,Fresh Fruits,89.0,61.15,0,1,₹50-149
+P0006,Fresho Mango Alphonso 6 pcs,Fresho,Fruits & Vegetables,Fresh Fruits,549.0,351.05,0,1,₹300+
+P0007,Fresho Grapes Green 500 g,Fresho,Fruits & Vegetables,Fresh Fruits,99.0,66.71,0,1,₹50-149
+P0008,Fresho Kiwi 3 pcs,Fresho,Fruits & Vegetables,Fresh Fruits,120.0,81.68,0,1,₹50-149
+P0009,Fresho Orange Nagpur 1 kg,Fresho,Fruits & Vegetables,Fresh Fruits,139.0,94.35,0,1,₹50-149
+P0010,Fresho Guava 500 g,Fresho,Fruits & Vegetables,Fresh Fruits,65.0,42.68,0,1,₹50-149
+P0011,Fresho Onion 1 kg,Fresho,Fruits & Vegetables,Fresh Vegetables,49.0,32.38,0,1,Under ₹50
+P0012,Fresho Tomato Hybrid 1 kg,Fresho,Fruits & Vegetables,Fresh Vegetables,42.0,27.71,0,1,Under ₹50
+P0013,Fresho Potato 1 kg,Fresho,Fruits & Vegetables,Fresh Vegetables,38.0,25.05,0,1,Under ₹50
+P0014,Fresho Coriander Bunch,Fresho,Fruits & Vegetables,Fresh Vegetables,15.0,9.25,0,1,Under ₹50
+P0015,Fresho Green Chilli 100 g,Fresho,Fruits & Vegetables,Fresh Vegetables,12.0,8.16,0,1,Under ₹50
+P0016,Fresho Ginger 200 g,Fresho,Fruits & Vegetables,Fresh Vegetables,36.0,24.58,0,1,Under ₹50
+P0017,Fresho Garlic 200 g,Fresho,Fruits & Vegetables,Fresh Vegetables,52.0,35.9,0,1,₹50-149
+P0018,Fresho Cucumber 500 g,Fresho,Fruits & Vegetables,Fresh Vegetables,32.0,20.95,0,1,Under ₹50
+P0019,Fresho Capsicum Green 500 g,Fresho,Fruits & Vegetables,Fresh Vegetables,48.0,30.81,0,1,Under ₹50
+P0020,Fresho Carrot 500 g,Fresho,Fruits & Vegetables,Fresh Vegetables,35.0,23.55,0,1,Under ₹50
+P0021,Fresho Lemon 6 pcs,Fresho,Fruits & Vegetables,Fresh Vegetables,30.0,20.73,0,1,Under ₹50
+P0022,Fresho Spinach Bunch,Fresho,Fruits & Vegetables,Fresh Vegetables,25.0,17.27,0,1,Under ₹50
+P0023,Fresho Avocado 1 pc,Fresho,Fruits & Vegetables,Exotics & Herbs,149.0,97.41,0,1,₹50-149
+P0024,Fresho Broccoli 1 pc,Fresho,Fruits & Vegetables,Exotics & Herbs,89.0,57.98,0,1,₹50-149
+P0025,Fresho Cherry Tomato 200 g,Fresho,Fruits & Vegetables,Exotics & Herbs,79.0,51.86,0,1,₹50-149
+P0026,Fresho Mushroom Button 200 g,Fresho,Fruits & Vegetables,Exotics & Herbs,55.0,37.77,0,1,₹50-149
+P0027,Fresho Baby Corn 200 g,Fresho,Fruits & Vegetables,Exotics & Herbs,45.0,29.89,0,1,Under ₹50
+P0028,Fresho Zucchini Green 500 g,Fresho,Fruits & Vegetables,Exotics & Herbs,99.0,66.04,0,1,₹50-149
+P0029,Amul Toned Milk 500 ml,Amul,"Dairy, Bread & Eggs",Milk,28.0,24.21,0,1,Under ₹50
+P0030,Amul Full Cream Milk 1 L,Amul,"Dairy, Bread & Eggs",Milk,68.0,57.68,0,1,₹50-149
+P0031,Nandini Toned Milk 500 ml,Nandini,"Dairy, Bread & Eggs",Milk,26.0,22.47,0,1,Under ₹50
+P0032,Mother Dairy Cow Milk 1 L,Mother Dairy,"Dairy, Bread & Eggs",Milk,62.0,52.89,0,1,₹50-149
+P0033,Heritage Toned Milk 1 L,Heritage,"Dairy, Bread & Eggs",Milk,58.0,50.36,0,1,₹50-149
+P0034,Akshayakalpa A2 Cow Milk 500 ml,Akshayakalpa,"Dairy, Bread & Eggs",Milk,55.0,47.45,0,1,₹50-149
+P0035,Amul Masti Dahi 400 g,Amul,"Dairy, Bread & Eggs","Curd, Paneer & Butter",35.0,29.9,0,1,Under ₹50
+P0036,Amul Fresh Paneer 200 g,Amul,"Dairy, Bread & Eggs","Curd, Paneer & Butter",90.0,81.58,0,1,₹50-149
+P0037,Amul Butter Salted 100 g,Amul,"Dairy, Bread & Eggs","Curd, Paneer & Butter",58.0,50.92,0,1,₹50-149
+P0038,Mother Dairy Probiotic Dahi 400 g,Mother Dairy,"Dairy, Bread & Eggs","Curd, Paneer & Butter",40.0,35.27,0,1,Under ₹50
+P0039,Milky Mist Malai Paneer 200 g,Milky Mist,"Dairy, Bread & Eggs","Curd, Paneer & Butter",99.0,87.71,0,1,₹50-149
+P0040,Epigamia Greek Yogurt 100 g,Epigamia,"Dairy, Bread & Eggs","Curd, Paneer & Butter",55.0,48.23,0,1,₹50-149
+P0041,Amul Cheese Slices 200 g,Amul,"Dairy, Bread & Eggs","Curd, Paneer & Butter",145.0,120.73,0,1,₹50-149
+P0042,Go Mozzarella 200 g,Go,"Dairy, Bread & Eggs","Curd, Paneer & Butter",135.0,120.37,0,1,₹50-149
+P0043,Britannia Sandwich Bread 400 g,Britannia,"Dairy, Bread & Eggs",Bread & Eggs,45.0,38.06,0,1,Under ₹50
+P0044,Modern Brown Bread 400 g,Modern,"Dairy, Bread & Eggs",Bread & Eggs,50.0,45.6,0,1,₹50-149
+P0045,English Oven Multigrain Bread 450 g,English Oven,"Dairy, Bread & Eggs",Bread & Eggs,60.0,52.7,0,1,₹50-149
+P0046,Harvest Gold Pav 6 pcs,Harvest Gold,"Dairy, Bread & Eggs",Bread & Eggs,30.0,25.98,0,1,Under ₹50
+P0047,Eggoz White Eggs 6 pcs,Eggoz,"Dairy, Bread & Eggs",Bread & Eggs,60.0,51.32,0,1,₹50-149
+P0048,Eggoz Brown Eggs 12 pcs,Eggoz,"Dairy, Bread & Eggs",Bread & Eggs,155.0,132.09,0,1,₹150-299
+P0049,Daily Basket Farm Eggs 30 pcs,Daily Basket,"Dairy, Bread & Eggs",Bread & Eggs,210.0,159.63,1,1,₹150-299
+P0050,Lay's Classic Salted 52 g,Lay's,Snacks & Munchies,Chips & Crisps,20.0,14.97,0,0,Under ₹50
+P0051,Lay's Magic Masala 52 g,Lay's,Snacks & Munchies,Chips & Crisps,20.0,15.03,0,0,Under ₹50
+P0052,Lay's Cream & Onion 52 g,Lay's,Snacks & Munchies,Chips & Crisps,20.0,14.37,0,0,Under ₹50
+P0053,Kurkure Masala Munch 75 g,Kurkure,Snacks & Munchies,Chips & Crisps,20.0,14.9,0,0,Under ₹50
+P0054,Pringles Original 107 g,Pringles,Snacks & Munchies,Chips & Crisps,115.0,88.77,0,0,₹50-149
+P0055,Doritos Nacho Cheese 60 g,Doritos,Snacks & Munchies,Chips & Crisps,50.0,38.42,0,0,₹50-149
+P0056,Daily Basket Banana Chips 150 g,Daily Basket,Snacks & Munchies,Chips & Crisps,70.0,47.11,1,0,₹50-149
+P0057,Haldiram Aloo Bhujia 400 g,Haldiram,Snacks & Munchies,Namkeen,110.0,80.03,0,0,₹50-149
+P0058,Haldiram Moong Dal 200 g,Haldiram,Snacks & Munchies,Namkeen,60.0,44.19,0,0,₹50-149
+P0059,Haldiram Khatta Meetha 400 g,Haldiram,Snacks & Munchies,Namkeen,105.0,75.89,0,0,₹50-149
+P0060,Bikaji Navratan Mix 400 g,Bikaji,Snacks & Munchies,Namkeen,99.0,74.32,0,0,₹50-149
+P0061,Bikaji Bhujia Sev 400 g,Bikaji,Snacks & Munchies,Namkeen,105.0,77.28,0,0,₹50-149
+P0062,Daily Basket Roasted Peanuts 200 g,Daily Basket,Snacks & Munchies,Namkeen,60.0,38.06,1,0,₹50-149
+P0063,Britannia Good Day Cashew 200 g,Britannia,Snacks & Munchies,Biscuits & Cookies,40.0,29.91,0,0,Under ₹50
+P0064,Sunfeast Dark Fantasy 300 g,Sunfeast,Snacks & Munchies,Biscuits & Cookies,150.0,109.29,0,0,₹150-299
+P0065,Parle-G 800 g,Parle,Snacks & Munchies,Biscuits & Cookies,90.0,68.09,0,0,₹50-149
+P0066,Cadbury Oreo Vanilla 120 g,Cadbury,Snacks & Munchies,Biscuits & Cookies,35.0,26.22,0,0,Under ₹50
+P0067,Britannia Marie Gold 250 g,Britannia,Snacks & Munchies,Biscuits & Cookies,35.0,26.23,0,0,Under ₹50
+P0068,McVitie's Digestive 1 kg,McVitie's,Snacks & Munchies,Biscuits & Cookies,230.0,177.08,0,0,₹150-299
+P0069,Parle Hide & Seek 200 g,Parle,Snacks & Munchies,Biscuits & Cookies,40.0,29.11,0,0,Under ₹50
+P0070,Cadbury Dairy Milk Silk 60 g,Cadbury,Snacks & Munchies,Chocolates,90.0,67.66,0,0,₹50-149
+P0071,Nestle KitKat 4 Finger,Nestle,Snacks & Munchies,Chocolates,40.0,29.59,0,0,Under ₹50
+P0072,Cadbury 5 Star 40 g,Cadbury,Snacks & Munchies,Chocolates,20.0,14.56,0,0,Under ₹50
+P0073,Ferrero Rocher 16 pcs,Ferrero,Snacks & Munchies,Chocolates,699.0,509.46,0,0,₹300+
+P0074,Cadbury Celebrations Pack 172 g,Cadbury,Snacks & Munchies,Chocolates,220.0,159.14,0,0,₹150-299
+P0075,Cadbury Bournville Dark 80 g,Cadbury,Snacks & Munchies,Chocolates,110.0,81.67,0,0,₹50-149
+P0076,Coca-Cola 750 ml,Coca-Cola,Cold Drinks & Juices,Soft Drinks,40.0,31.62,0,0,Under ₹50
+P0077,Thums Up 750 ml,Thums Up,Cold Drinks & Juices,Soft Drinks,40.0,31.28,0,0,Under ₹50
+P0078,Sprite 750 ml,Sprite,Cold Drinks & Juices,Soft Drinks,40.0,32.89,0,0,Under ₹50
+P0079,Pepsi 2.25 L,Pepsi,Cold Drinks & Juices,Soft Drinks,99.0,80.8,0,0,₹50-149
+P0080,Coca-Cola Coke Zero Can 300 ml,Coca-Cola,Cold Drinks & Juices,Soft Drinks,40.0,32.52,0,0,Under ₹50
+P0081,Limca 750 ml,Limca,Cold Drinks & Juices,Soft Drinks,40.0,32.2,0,0,Under ₹50
+P0082,Real Mixed Fruit 1 L,Real,Cold Drinks & Juices,Juices & Drinks,120.0,92.4,0,0,₹50-149
+P0083,Mango Frooti 600 ml,Frooti,Cold Drinks & Juices,Juices & Drinks,35.0,28.09,0,0,Under ₹50
+P0084,Tropicana Orange Juice 1 L,Tropicana,Cold Drinks & Juices,Juices & Drinks,135.0,106.58,0,0,₹50-149
+P0085,Raw Pressery Coconut Water 200 ml,Raw Pressery,Cold Drinks & Juices,Juices & Drinks,60.0,44.85,0,0,₹50-149
+P0086,Glucon-D 500 g,Glucon-D,Cold Drinks & Juices,Juices & Drinks,125.0,98.61,0,0,₹50-149
+P0087,Bisleri Packaged Water 1 L,Bisleri,Cold Drinks & Juices,"Water, Soda & Energy",20.0,15.23,0,0,Under ₹50
+P0088,Bisleri Packaged Water 5 L,Bisleri,Cold Drinks & Juices,"Water, Soda & Energy",85.0,68.28,0,0,₹50-149
+P0089,Kinley Club Soda 750 ml,Kinley,Cold Drinks & Juices,"Water, Soda & Energy",20.0,15.7,0,0,Under ₹50
+P0090,Red Bull 250 ml,Red Bull,Cold Drinks & Juices,"Water, Soda & Energy",125.0,100.47,0,0,₹50-149
+P0091,Sting 250 ml,Sting,Cold Drinks & Juices,"Water, Soda & Energy",20.0,15.77,0,0,Under ₹50
+P0092,Monster 350 ml,Monster,Cold Drinks & Juices,"Water, Soda & Energy",125.0,94.87,0,0,₹50-149
+P0093,Brooke Bond Taj Mahal Tea 500 g,Brooke Bond,Cold Drinks & Juices,Tea & Coffee,320.0,263.42,0,0,₹300+
+P0094,Tata Tea Gold 500 g,Tata Tea,Cold Drinks & Juices,Tea & Coffee,300.0,230.74,0,0,₹300+
+P0095,Nescafe Classic 100 g,Nescafe,Cold Drinks & Juices,Tea & Coffee,330.0,255.44,0,0,₹300+
+P0096,Bru Instant 100 g,Bru,Cold Drinks & Juices,Tea & Coffee,260.0,206.66,0,0,₹150-299
+P0097,Lipton Green Tea 25 bags,Lipton,Cold Drinks & Juices,Tea & Coffee,175.0,142.83,0,0,₹150-299
+P0098,Aashirvaad Whole Wheat Atta 5 kg,Aashirvaad,"Atta, Rice & Dal",Atta & Flours,285.0,253.14,0,0,₹150-299
+P0099,Pillsbury Chakki Atta 10 kg,Pillsbury,"Atta, Rice & Dal",Atta & Flours,520.0,469.68,0,0,₹300+
+P0100,Tata Sampann Besan 500 g,Tata Sampann,"Atta, Rice & Dal",Atta & Flours,75.0,66.31,0,0,₹50-149
+P0101,Daily Basket Maida 1 kg,Daily Basket,"Atta, Rice & Dal",Atta & Flours,55.0,43.97,1,0,₹50-149
+P0102,Daily Basket Sooji 500 g,Daily Basket,"Atta, Rice & Dal",Atta & Flours,40.0,30.4,1,0,Under ₹50
+P0103,India Gate Basmati Rice 1 kg,India Gate,"Atta, Rice & Dal",Rice,145.0,129.92,0,0,₹50-149
+P0104,Daily Basket Sona Masoori 5 kg,Daily Basket,"Atta, Rice & Dal",Rice,380.0,313.72,1,0,₹300+
+P0105,Daawat Basmati Rice 5 kg,Daawat,"Atta, Rice & Dal",Rice,699.0,618.98,0,0,₹300+
+P0106,Daily Basket Poha 500 g,Daily Basket,"Atta, Rice & Dal",Rice,45.0,35.75,1,0,Under ₹50
+P0107,Tata Sampann Toor Dal 1 kg,Tata Sampann,"Atta, Rice & Dal",Dals & Pulses,189.0,161.79,0,0,₹150-299
+P0108,Daily Basket Moong Dal 1 kg,Daily Basket,"Atta, Rice & Dal",Dals & Pulses,155.0,120.76,1,0,₹150-299
+P0109,Daily Basket Chana Dal 1 kg,Daily Basket,"Atta, Rice & Dal",Dals & Pulses,110.0,87.02,1,0,₹50-149
+P0110,Tata Sampann Masoor Dal 1 kg,Tata Sampann,"Atta, Rice & Dal",Dals & Pulses,135.0,115.21,0,0,₹50-149
+P0111,Daily Basket Rajma 500 g,Daily Basket,"Atta, Rice & Dal",Dals & Pulses,95.0,78.82,1,0,₹50-149
+P0112,Fortune Sunflower Oil 1 L,Fortune,"Atta, Rice & Dal",Oil & Ghee,155.0,140.43,0,0,₹150-299
+P0113,Fortune Mustard Oil 1 L,Fortune,"Atta, Rice & Dal",Oil & Ghee,175.0,159.8,0,0,₹150-299
+P0114,Amul Cow Ghee 1 L,Amul,"Atta, Rice & Dal",Oil & Ghee,650.0,584.83,0,0,₹300+
+P0115,Daily Basket Groundnut Oil 1 L,Daily Basket,"Atta, Rice & Dal",Oil & Ghee,190.0,158.54,1,0,₹150-299
+P0116,Tata Iodised Salt 1 kg,Tata,"Atta, Rice & Dal",Masala & Salt,28.0,24.48,0,0,Under ₹50
+P0117,Everest Garam Masala 100 g,Everest,"Atta, Rice & Dal",Masala & Salt,85.0,76.12,0,0,₹50-149
+P0118,Everest Turmeric 200 g,Everest,"Atta, Rice & Dal",Masala & Salt,68.0,63.02,0,0,₹50-149
+P0119,MDH Red Chilli 200 g,MDH,"Atta, Rice & Dal",Masala & Salt,90.0,82.39,0,0,₹50-149
+P0120,Daily Basket Sugar 1 kg,Daily Basket,"Atta, Rice & Dal",Masala & Salt,55.0,43.57,1,0,₹50-149
+P0121,Daily Basket Jaggery 1 kg,Daily Basket,"Atta, Rice & Dal",Masala & Salt,90.0,70.11,1,0,₹50-149
+P0122,Maggi Masala 4 pack,Maggi,Instant & Frozen Food,Noodles & Pasta,56.0,39.76,0,0,₹50-149
+P0123,Sunfeast Yippee Magic Masala 4 pack,Sunfeast,Instant & Frozen Food,Noodles & Pasta,52.0,35.73,0,0,₹50-149
+P0124,Del Monte Penne Pasta 500 g,Del Monte,Instant & Frozen Food,Noodles & Pasta,120.0,89.96,0,0,₹50-149
+P0125,Maggi Cup Noodles Mazedaar,Maggi,Instant & Frozen Food,Noodles & Pasta,50.0,39.24,0,0,₹50-149
+P0126,Samyang Ramen Spicy 120 g,Samyang,Instant & Frozen Food,Noodles & Pasta,140.0,113.86,0,0,₹50-149
+P0127,McCain French Fries 420 g,McCain,Instant & Frozen Food,Frozen Snacks,135.0,101.7,0,0,₹50-149
+P0128,McCain Aloo Tikki 400 g,McCain,Instant & Frozen Food,Frozen Snacks,125.0,97.54,0,0,₹50-149
+P0129,Venky's Chicken Nuggets 400 g,Venky's,Instant & Frozen Food,Frozen Snacks,230.0,177.19,0,0,₹150-299
+P0130,Prasuma Veg Momos 10 pcs,Prasuma,Instant & Frozen Food,Frozen Snacks,165.0,127.92,0,0,₹150-299
+P0131,Safal Frozen Green Peas 500 g,Safal,Instant & Frozen Food,Frozen Snacks,95.0,72.53,0,0,₹50-149
+P0132,Kwality Walls Vanilla Tub 1 L,Kwality Walls,Instant & Frozen Food,Ice Cream,230.0,168.67,0,0,₹150-299
+P0133,Amul Butterscotch Tub 700 ml,Amul,Instant & Frozen Food,Ice Cream,180.0,136.09,0,0,₹150-299
+P0134,Kwality Walls Cornetto Choco,Kwality Walls,Instant & Frozen Food,Ice Cream,50.0,38.2,0,0,₹50-149
+P0135,Kwality Walls Magnum Almond,Kwality Walls,Instant & Frozen Food,Ice Cream,90.0,70.73,0,0,₹50-149
+P0136,Havmor Kulfi 4 pcs,Havmor,Instant & Frozen Food,Ice Cream,120.0,96.22,0,0,₹50-149
+P0137,MTR Dal Makhani 300 g,MTR,Instant & Frozen Food,Ready to Eat,120.0,92.66,0,0,₹50-149
+P0138,ITC Kitchens Paneer Butter Masala 300 g,ITC Kitchens,Instant & Frozen Food,Ready to Eat,140.0,106.59,0,0,₹50-149
+P0139,MTR Upma Mix 200 g,MTR,Instant & Frozen Food,Ready to Eat,65.0,46.53,0,0,₹50-149
+P0140,Quaker Oats 1 kg,Quaker,Instant & Frozen Food,Ready to Eat,210.0,158.92,0,0,₹150-299
+P0141,Licious Chicken Curry Cut 500 g,Licious,"Meat, Fish & Eggs",Chicken,189.0,150.34,0,1,₹150-299
+P0142,Licious Chicken Breast Boneless 450 g,Licious,"Meat, Fish & Eggs",Chicken,289.0,240.59,0,1,₹150-299
+P0143,FreshToHome Chicken Keema 450 g,FreshToHome,"Meat, Fish & Eggs",Chicken,259.0,220.05,0,1,₹150-299
+P0144,Licious Mutton Curry Cut 500 g,Licious,"Meat, Fish & Eggs",Mutton & Seafood,549.0,463.43,0,1,₹300+
+P0145,FreshToHome Rohu Fish Curry Cut 500 g,FreshToHome,"Meat, Fish & Eggs",Mutton & Seafood,299.0,250.6,0,1,₹150-299
+P0146,Licious Prawns Medium 250 g,Licious,"Meat, Fish & Eggs",Mutton & Seafood,329.0,252.27,0,1,₹300+
+P0147,Dove Cream Bar 3x100 g,Dove,Personal Care,Bath & Body,180.0,129.7,0,0,₹150-299
+P0148,Lux Soap 4x150 g,Lux,Personal Care,Bath & Body,175.0,118.83,0,0,₹150-299
+P0149,Nivea Body Wash 250 ml,Nivea,Personal Care,Bath & Body,249.0,179.92,0,0,₹150-299
+P0150,Dettol Handwash Refill 750 ml,Dettol,Personal Care,Bath & Body,99.0,66.99,0,0,₹50-149
+P0151,Head & Shoulders Shampoo 340 ml,Head & Shoulders,Personal Care,Hair Care,399.0,275.46,0,0,₹300+
+P0152,Dove Shampoo 180 ml,Dove,Personal Care,Hair Care,199.0,140.08,0,0,₹150-299
+P0153,Parachute Hair Oil 300 ml,Parachute,Personal Care,Hair Care,160.0,112.16,0,0,₹150-299
+P0154,TRESemme Conditioner 180 ml,TRESemme,Personal Care,Hair Care,225.0,161.18,0,0,₹150-299
+P0155,Colgate Toothpaste 150 g,Colgate,Personal Care,Oral Care,99.0,68.2,0,0,₹50-149
+P0156,Sensodyne Toothpaste 150 g,Sensodyne,Personal Care,Oral Care,220.0,156.5,0,0,₹150-299
+P0157,Oral-B Toothbrush 4 pack,Oral-B,Personal Care,Oral Care,150.0,109.6,0,0,₹150-299
+P0158,Himalaya Face Wash 100 g,Himalaya,Personal Care,Skin & Hygiene,199.0,145.66,0,0,₹150-299
+P0159,Lakme Sunscreen SPF50 50 g,Lakme,Personal Care,Skin & Hygiene,349.0,242.79,0,0,₹300+
+P0160,Whisper Sanitary Pads XL 30,Whisper,Personal Care,Skin & Hygiene,320.0,211.37,0,0,₹300+
+P0161,Gillette Shaving Foam 418 g,Gillette,Personal Care,Skin & Hygiene,299.0,208.1,0,0,₹150-299
+P0162,Surf Excel Detergent Powder 2 kg,Surf Excel,Home & Cleaning,Detergents,299.0,216.17,0,0,₹150-299
+P0163,Ariel Liquid Detergent 2 L,Ariel,Home & Cleaning,Detergents,449.0,320.07,0,0,₹300+
+P0164,Comfort Fabric Conditioner 860 ml,Comfort,Home & Cleaning,Detergents,230.0,158.09,0,0,₹150-299
+P0165,Vim Dishwash Gel 750 ml,Vim,Home & Cleaning,Cleaners,175.0,125.04,0,0,₹150-299
+P0166,Lizol Floor Cleaner 975 ml,Lizol,Home & Cleaning,Cleaners,225.0,164.31,0,0,₹150-299
+P0167,Harpic Toilet Cleaner 1 L,Harpic,Home & Cleaning,Cleaners,199.0,137.78,0,0,₹150-299
+P0168,Daily Basket Garbage Bags Medium 30,Daily Basket,Home & Cleaning,Cleaners,99.0,61.31,1,0,₹50-149
+P0169,Origami Tissue Roll 4 pack,Origami,Home & Cleaning,Home Needs,160.0,109.06,0,0,₹150-299
+P0170,Freshwrapp Aluminium Foil 9 m,Freshwrapp,Home & Cleaning,Home Needs,110.0,78.7,0,0,₹50-149
+P0171,Good Knight Mosquito Refill 2 pack,Good Knight,Home & Cleaning,Home Needs,159.0,119.35,0,0,₹150-299
+P0172,Duracell AA Batteries 4 pack,Duracell,Home & Cleaning,Home Needs,140.0,105.59,0,0,₹50-149
+P0173,Philips LED Bulb 9 W,Philips,Home & Cleaning,Home Needs,120.0,81.45,0,0,₹50-149
+P0174,Pampers Diaper Pants M 56,Pampers,Baby Care,Diapers & Wipes,899.0,716.42,0,0,₹300+
+P0175,MamyPoko Diaper Pants L 50,MamyPoko,Baby Care,Diapers & Wipes,849.0,716.97,0,0,₹300+
+P0176,Himalaya Baby Wipes 72,Himalaya,Baby Care,Diapers & Wipes,199.0,169.07,0,0,₹150-299
+P0177,Nestle Cerelac Wheat Apple 300 g,Nestle,Baby Care,Baby Food,285.0,228.99,0,0,₹150-299
+P0178,Nestle Lactogen Stage 1 400 g,Nestle,Baby Care,Baby Food,465.0,403.47,0,0,₹300+
+P0179,Haldiram Kaju Katli 250 g,Haldiram,Festive & Gifting,Sweets & Mithai,320.0,224.76,0,0,₹300+
+P0180,Haldiram Soan Papdi 500 g,Haldiram,Festive & Gifting,Sweets & Mithai,180.0,119.51,0,0,₹150-299
+P0181,Haldiram Rasgulla 1 kg,Haldiram,Festive & Gifting,Sweets & Mithai,250.0,172.47,0,0,₹150-299
+P0182,Daily Basket Dry Fruit Gift Box 500 g,Daily Basket,Festive & Gifting,Sweets & Mithai,799.0,471.51,1,0,₹300+
+P0183,Bikanervala Gulab Jamun 1 kg,Bikanervala,Festive & Gifting,Sweets & Mithai,260.0,177.86,0,0,₹150-299
+P0184,Cycle Agarbatti 100 sticks,Cycle,Festive & Gifting,Pooja Needs,99.0,66.48,0,0,₹50-149
+P0185,Daily Basket Diya Clay 12 pcs,Daily Basket,Festive & Gifting,Pooja Needs,120.0,66.58,1,0,₹50-149
+P0186,Mangaldeep Camphor 50 g,Mangaldeep,Festive & Gifting,Pooja Needs,75.0,50.83,0,0,₹50-149
+P0187,Daily Basket Rakhi Set of 3,Daily Basket,Festive & Gifting,Pooja Needs,199.0,114.21,1,0,₹150-299
+P0188,Daily Basket Colours Herbal Gulal 4x100 g,Daily Basket,Festive & Gifting,Pooja Needs,249.0,159.67,1,0,₹150-299
+P0189,Fresho Rose Bouquet 12 stems,Fresho,Festive & Gifting,Flowers & Cakes,449.0,265.46,0,0,₹300+
+P0190,Theobroma Chocolate Truffle Cake 500 g,Theobroma,Festive & Gifting,Flowers & Cakes,599.0,419.95,0,0,₹300+
+P0191,Daily Basket Party Candles Set,Daily Basket,Festive & Gifting,Flowers & Cakes,149.0,92.45,1,0,₹50-149
